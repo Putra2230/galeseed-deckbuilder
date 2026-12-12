@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GALESEED — Deck of the Sky Garden</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="sky">
+  <div id="clouds" aria-hidden="true"></div>
+  <div id="islands" aria-hidden="true"></div>
+</div>
+
+<header id="topbar">
+  <div id="brand">GALESEED<span>deck of the sky garden</span></div>
+  <div id="run-stats">
+    <span class="stat" id="stat-hp" title="Health"></span>
+    <span class="stat" id="stat-gold" title="Suncoins"></span>
+    <span class="stat" id="stat-floor" title="Garden row"></span>
+    <span class="stat" id="stat-deck" title="Cards in deck (D)"></span>
+  </div>
+  <div id="relic-row" title="Relics"></div>
+  <div id="top-actions">
+    <button id="btn-map" class="ghost-btn" title="View the garden map (M)">Map</button>
+    <button id="btn-deck" class="ghost-btn" title="View your deck (D)">Deck</button>
+    <button id="btn-sound" class="ghost-btn" title="Toggle sound">Sound on</button>
+    <button id="btn-help" class="ghost-btn" title="How to play (H)">Help</button>
+  </div>
+</header>
+
+<main id="stage">
+  <section id="screen-title" class="screen"></section>
+  <section id="screen-map" class="screen hidden"></section>
+  <section id="screen-combat" class="screen hidden"></section>
+  <section id="screen-reward" class="screen hidden"></section>
+  <section id="screen-shop" class="screen hidden"></section>
+  <section id="screen-rest" class="screen hidden"></section>
+  <section id="screen-event" class="screen hidden"></section>
+  <section id="screen-end" class="screen hidden"></section>
+</main>
+
+<div id="overlay" class="hidden">
+  <div id="overlay-card">
+    <div id="overlay-head">
+      <h2 id="overlay-title"></h2>
+      <button id="overlay-close" class="ghost-btn">Close (Esc)</button>
+    </div>
+    <div id="overlay-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="hidden"></div>
+<div id="fx-layer" aria-hidden="true"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
